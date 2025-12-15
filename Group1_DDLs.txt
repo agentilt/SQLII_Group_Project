@@ -1,0 +1,114 @@
+-- Group 1 DDLs (MySQL 5.7 compatible)
+-- Schema for UCL-style season, teams, players, stadiums, matches, and events
+-- Engine: InnoDB, Charset: utf8mb4
+
+CREATE TABLE season (
+    season_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(20) NOT NULL UNIQUE,
+    start_date DATE NOT NULL,
+    end_date DATE NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE position_dim (
+    position_code CHAR(3) PRIMARY KEY,
+    position_name VARCHAR(30) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE team (
+    team_id INT AUTO_INCREMENT PRIMARY KEY,
+    team_name VARCHAR(80) NOT NULL UNIQUE,
+    city VARCHAR(80),
+    country VARCHAR(80)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE stadium (
+    stadium_id INT AUTO_INCREMENT PRIMARY KEY,
+    stadium_name VARCHAR(120) NOT NULL UNIQUE,
+    city VARCHAR(80),
+    country VARCHAR(80),
+    capacity INT,
+    home_team_id INT,
+    CONSTRAINT fk_stadium_team FOREIGN KEY (home_team_id) REFERENCES team(team_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE team_season (
+    team_season_id INT AUTO_INCREMENT PRIMARY KEY,
+    team_id INT NOT NULL,
+    season_id INT NOT NULL,
+    home_stadium_id INT NOT NULL,
+    CONSTRAINT uq_team_season UNIQUE (team_id, season_id),
+    CONSTRAINT fk_ts_team FOREIGN KEY (team_id) REFERENCES team(team_id),
+    CONSTRAINT fk_ts_season FOREIGN KEY (season_id) REFERENCES season(season_id),
+    CONSTRAINT fk_ts_stadium FOREIGN KEY (home_stadium_id) REFERENCES stadium(stadium_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE player (
+    player_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(120) NOT NULL,
+    nationality VARCHAR(80) NOT NULL,
+    position_code CHAR(3) NOT NULL,
+    dominant_foot ENUM('Left','Right','Both') DEFAULT 'Right',
+    CONSTRAINT fk_player_position FOREIGN KEY (position_code) REFERENCES position_dim(position_code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE contract (
+    contract_id INT AUTO_INCREMENT PRIMARY KEY,
+    player_id INT NOT NULL,
+    team_id INT NOT NULL,
+    season_id INT NOT NULL,
+    transfer_fee DECIMAL(12,2) DEFAULT 0.00,
+    annual_salary DECIMAL(12,2) DEFAULT 0.00,
+    CONSTRAINT uq_contract UNIQUE (player_id, season_id),
+    CONSTRAINT fk_contract_player FOREIGN KEY (player_id) REFERENCES player(player_id),
+    CONSTRAINT fk_contract_team FOREIGN KEY (team_id) REFERENCES team(team_id),
+    CONSTRAINT fk_contract_season FOREIGN KEY (season_id) REFERENCES season(season_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- Avoid reserved word MATCH by naming match_fixture
+CREATE TABLE match_fixture (
+    match_id INT AUTO_INCREMENT PRIMARY KEY,
+    season_id INT NOT NULL,
+    matchday INT NOT NULL,
+    match_date DATE NOT NULL,
+    stadium_id INT NOT NULL,
+    home_team_id INT NOT NULL,
+    away_team_id INT NOT NULL,
+    home_score TINYINT NOT NULL,
+    away_score TINYINT NOT NULL,
+    attendance INT,
+    ticket_price DECIMAL(8,2),
+    CONSTRAINT fk_match_season FOREIGN KEY (season_id) REFERENCES season(season_id),
+    CONSTRAINT fk_match_stadium FOREIGN KEY (stadium_id) REFERENCES stadium(stadium_id),
+    CONSTRAINT fk_match_home_team FOREIGN KEY (home_team_id) REFERENCES team(team_id),
+    CONSTRAINT fk_match_away_team FOREIGN KEY (away_team_id) REFERENCES team(team_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE match_event (
+    event_id INT AUTO_INCREMENT PRIMARY KEY,
+    match_id INT NOT NULL,
+    team_id INT NOT NULL,
+    player_id INT NOT NULL,
+    event_minute TINYINT NOT NULL,
+    event_type ENUM('GOAL','ASSIST','YELLOW_CARD','RED_CARD','OWN_GOAL') NOT NULL,
+    CONSTRAINT fk_me_match FOREIGN KEY (match_id) REFERENCES match_fixture(match_id),
+    CONSTRAINT fk_me_team FOREIGN KEY (team_id) REFERENCES team(team_id),
+    CONSTRAINT fk_me_player FOREIGN KEY (player_id) REFERENCES player(player_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE standings (
+    standings_id INT AUTO_INCREMENT PRIMARY KEY,
+    season_id INT NOT NULL,
+    team_id INT NOT NULL,
+    played TINYINT NOT NULL,
+    won TINYINT NOT NULL,
+    drawn TINYINT NOT NULL,
+    lost TINYINT NOT NULL,
+    goals_for SMALLINT NOT NULL,
+    goals_against SMALLINT NOT NULL,
+    points SMALLINT NOT NULL,
+    rank_in_season TINYINT NOT NULL,
+    CONSTRAINT uq_standings UNIQUE (season_id, team_id),
+    CONSTRAINT fk_standings_season FOREIGN KEY (season_id) REFERENCES season(season_id),
+    CONSTRAINT fk_standings_team FOREIGN KEY (team_id) REFERENCES team(team_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+

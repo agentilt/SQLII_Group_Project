@@ -1,0 +1,607 @@
+{
+  "revenue_top3": [
+    {
+      "venue": "Anfield",
+      "revenue": 27873630.0
+    },
+    {
+      "venue": "Stadio Giuseppe Meazza",
+      "revenue": 26623440.0
+    },
+    {
+      "venue": "Etihad Stadium",
+      "revenue": 26619120.0
+    }
+  ],
+  "forward_corr": 0.22579214556991892,
+  "nationalities": [
+    {
+      "team_name": "RB Leipzig",
+      "nationality_count": 12
+    },
+    {
+      "team_name": "Atalanta",
+      "nationality_count": 11
+    },
+    {
+      "team_name": "Chelsea",
+      "nationality_count": 11
+    },
+    {
+      "team_name": "Arsenal FC",
+      "nationality_count": 10
+    },
+    {
+      "team_name": "Atl\u00e9tico de Madrid",
+      "nationality_count": 10
+    },
+    {
+      "team_name": "Liverpool",
+      "nationality_count": 10
+    },
+    {
+      "team_name": "Juventus FC",
+      "nationality_count": 9
+    },
+    {
+      "team_name": "Manchester City",
+      "nationality_count": 9
+    },
+    {
+      "team_name": "Milan",
+      "nationality_count": 9
+    },
+    {
+      "team_name": "Paris Saint-Germain",
+      "nationality_count": 9
+    },
+    {
+      "team_name": "Tottenham Hotspur",
+      "nationality_count": 9
+    },
+    {
+      "team_name": "Dortmund",
+      "nationality_count": 8
+    },
+    {
+      "team_name": "Leicester City",
+      "nationality_count": 8
+    },
+    {
+      "team_name": "Manchester United",
+      "nationality_count": 8
+    },
+    {
+      "team_name": "Real Madrid",
+      "nationality_count": 8
+    },
+    {
+      "team_name": "Aston Villa",
+      "nationality_count": 7
+    },
+    {
+      "team_name": "Barcelona",
+      "nationality_count": 7
+    },
+    {
+      "team_name": "SSC Napoli",
+      "nationality_count": 7
+    },
+    {
+      "team_name": "Everton FC",
+      "nationality_count": 6
+    },
+    {
+      "team_name": "Inter",
+      "nationality_count": 6
+    },
+    {
+      "team_name": "West Ham United",
+      "nationality_count": 6
+    },
+    {
+      "team_name": "Wolverhampton Wanderers",
+      "nationality_count": 6
+    },
+    {
+      "team_name": "AS Roma",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Ajax",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Bayer 04 Leverkusen",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Bayern Munich",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Benfica",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Brighton & Hove Albion",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Leeds United",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Lille",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Olympique Marseille",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "Sevilla",
+      "nationality_count": 5
+    },
+    {
+      "team_name": "ACF Fiorentina",
+      "nationality_count": 4
+    },
+    {
+      "team_name": "AS Monaco",
+      "nationality_count": 4
+    },
+    {
+      "team_name": "Borussia M\u00f6nchengladbach",
+      "nationality_count": 4
+    },
+    {
+      "team_name": "SS Lazio",
+      "nationality_count": 4
+    },
+    {
+      "team_name": "Wolfsburg",
+      "nationality_count": 4
+    },
+    {
+      "team_name": "Crystal Palace",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Eintracht Frankfurt",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Olympique Lyon",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Porto",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Real Betis Balompi\u00e9",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Real Sociedad",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Southampton FC",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Valencia CF",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "VfB Stuttgart",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Villarreal",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Zenit",
+      "nationality_count": 3
+    },
+    {
+      "team_name": "Brentford FC",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Club Atl\u00e9tico River Plate",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Club Brugge",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Clube de Regatas do Flamengo",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Newcastle United",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "OGC Nice",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "PSV",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Shakhtar",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Sporting CP",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "TSG 1899 Hoffenheim",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "US Sassuolo",
+      "nationality_count": 2
+    },
+    {
+      "team_name": "Al-Rayyan SC",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Athletic Bilbao",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Bologna FC 1909",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Burnley FC",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Cagliari Calcio",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Celta de Vigo",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Club Atl\u00e9tico V\u00e9lez Sarsfield",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Dynamo Kyiv",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "FC Metz",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Feyenoord Rotterdam",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Getafe CF",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "KRC Genk",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Norwich City",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "RCD Espanyol Barcelona",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Red Bull Salzburg",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Rubin Kazan",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Sheffield United",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Stade Rennais FC",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Torino FC",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "UC Sampdoria",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "UD Almer\u00eda",
+      "nationality_count": 1
+    },
+    {
+      "team_name": "Watford FC",
+      "nationality_count": 1
+    }
+  ],
+  "goals_trend": [
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2021-09-28",
+      "matchday": "2",
+      "goals_scored": 1
+    },
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2021-11-03",
+      "matchday": "4",
+      "goals_scored": 2
+    },
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2021-12-07",
+      "matchday": "6",
+      "goals_scored": 2
+    },
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2022-03-09",
+      "matchday": "",
+      "goals_scored": 3
+    },
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2022-04-12",
+      "matchday": "",
+      "goals_scored": 2
+    },
+    {
+      "team_name": "Real Madrid",
+      "match_date": "2022-05-04",
+      "matchday": "",
+      "goals_scored": 3
+    }
+  ],
+  "home_attendance": [
+    {
+      "team_name": "Liverpool eng",
+      "home_matches": 7,
+      "total_home_attendance": 384707.0,
+      "avg_home_attendance": 54958.142857142855,
+      "home_revenue": 34623630.0
+    },
+    {
+      "team_name": "Manchester City eng",
+      "home_matches": 6,
+      "total_home_attendance": 295768.0,
+      "avg_home_attendance": 49294.666666666664,
+      "home_revenue": 26619120.0
+    },
+    {
+      "team_name": "Manchester Utd eng",
+      "home_matches": 4,
+      "total_home_attendance": 291573.0,
+      "avg_home_attendance": 72893.25,
+      "home_revenue": 26241570.0
+    },
+    {
+      "team_name": "Atletico Madrid",
+      "home_matches": 5,
+      "total_home_attendance": 290790.0,
+      "avg_home_attendance": 58158.0,
+      "home_revenue": 26171100.0
+    },
+    {
+      "team_name": "Real Madrid",
+      "home_matches": 6,
+      "total_home_attendance": 288664.0,
+      "avg_home_attendance": 48110.666666666664,
+      "home_revenue": 25979760.0
+    },
+    {
+      "team_name": "Benfica",
+      "home_matches": 5,
+      "total_home_attendance": 235639.0,
+      "avg_home_attendance": 47127.8,
+      "home_revenue": 21207510.0
+    },
+    {
+      "team_name": "Chelsea",
+      "home_matches": 5,
+      "total_home_attendance": 195381.0,
+      "avg_home_attendance": 39076.2,
+      "home_revenue": 17584290.0
+    },
+    {
+      "team_name": "Paris S-G fr",
+      "home_matches": 4,
+      "total_home_attendance": 179644.0,
+      "avg_home_attendance": 44911.0,
+      "home_revenue": 16167960.0
+    },
+    {
+      "team_name": "Bayern Munich",
+      "home_matches": 5,
+      "total_home_attendance": 170000.0,
+      "avg_home_attendance": 34000.0,
+      "home_revenue": 15300000.0
+    },
+    {
+      "team_name": "Inter",
+      "home_matches": 4,
+      "total_home_attendance": 164530.0,
+      "avg_home_attendance": 41132.5,
+      "home_revenue": 14807700.0
+    },
+    {
+      "team_name": "Ajax",
+      "home_matches": 4,
+      "total_home_attendance": 160723.0,
+      "avg_home_attendance": 40180.75,
+      "home_revenue": 14465070.0
+    },
+    {
+      "team_name": "Lille",
+      "home_matches": 4,
+      "total_home_attendance": 151297.0,
+      "avg_home_attendance": 37824.25,
+      "home_revenue": 13616730.0
+    },
+    {
+      "team_name": "Sporting CP",
+      "home_matches": 4,
+      "total_home_attendance": 150687.0,
+      "avg_home_attendance": 37671.75,
+      "home_revenue": 13561830.0
+    },
+    {
+      "team_name": "Barcelona",
+      "home_matches": 3,
+      "total_home_attendance": 135277.0,
+      "avg_home_attendance": 45092.333333333336,
+      "home_revenue": 12174930.0
+    },
+    {
+      "team_name": "Milan",
+      "home_matches": 3,
+      "total_home_attendance": 131286.0,
+      "avg_home_attendance": 43762.0,
+      "home_revenue": 11815740.0
+    },
+    {
+      "team_name": "Villarreal",
+      "home_matches": 6,
+      "total_home_attendance": 111658.0,
+      "avg_home_attendance": 18609.666666666668,
+      "home_revenue": 10049220.0
+    },
+    {
+      "team_name": "Dortmund",
+      "home_matches": 3,
+      "total_home_attendance": 94820.0,
+      "avg_home_attendance": 31606.666666666668,
+      "home_revenue": 8533800.0
+    },
+    {
+      "team_name": "Porto",
+      "home_matches": 3,
+      "total_home_attendance": 94480.0,
+      "avg_home_attendance": 31493.333333333332,
+      "home_revenue": 8503200.0
+    },
+    {
+      "team_name": "Young Boys ch",
+      "home_matches": 3,
+      "total_home_attendance": 89638.0,
+      "avg_home_attendance": 29879.333333333332,
+      "home_revenue": 8067420.0
+    },
+    {
+      "team_name": "Juventus",
+      "home_matches": 4,
+      "total_home_attendance": 87873.0,
+      "avg_home_attendance": 21968.25,
+      "home_revenue": 7908570.0
+    },
+    {
+      "team_name": "RB Salzburg at",
+      "home_matches": 4,
+      "total_home_attendance": 83247.0,
+      "avg_home_attendance": 20811.75,
+      "home_revenue": 7492230.0
+    },
+    {
+      "team_name": "Dynamo Kyiv",
+      "home_matches": 3,
+      "total_home_attendance": 81767.0,
+      "avg_home_attendance": 27255.666666666668,
+      "home_revenue": 7359030.0
+    },
+    {
+      "team_name": "Club Brugge",
+      "home_matches": 3,
+      "total_home_attendance": 76533.0,
+      "avg_home_attendance": 25511.0,
+      "home_revenue": 6887970.0
+    },
+    {
+      "team_name": "Sevilla",
+      "home_matches": 3,
+      "total_home_attendance": 76405.0,
+      "avg_home_attendance": 25468.333333333332,
+      "home_revenue": 6876450.0
+    },
+    {
+      "team_name": "Shakhtar ua",
+      "home_matches": 3,
+      "total_home_attendance": 67048.0,
+      "avg_home_attendance": 22349.333333333332,
+      "home_revenue": 6034320.0
+    },
+    {
+      "team_name": "Zenit",
+      "home_matches": 3,
+      "total_home_attendance": 63405.0,
+      "avg_home_attendance": 21135.0,
+      "home_revenue": 5706450.0
+    },
+    {
+      "team_name": "RB Leipzig",
+      "home_matches": 3,
+      "total_home_attendance": 63294.0,
+      "avg_home_attendance": 21098.0,
+      "home_revenue": 5696460.0
+    },
+    {
+      "team_name": "Besiktas",
+      "home_matches": 3,
+      "total_home_attendance": 57093.0,
+      "avg_home_attendance": 19031.0,
+      "home_revenue": 5138370.0
+    },
+    {
+      "team_name": "Malm\u00f6 se",
+      "home_matches": 3,
+      "total_home_attendance": 40903.0,
+      "avg_home_attendance": 13634.333333333334,
+      "home_revenue": 3681270.0
+    },
+    {
+      "team_name": "Atalanta",
+      "home_matches": 3,
+      "total_home_attendance": 34669.0,
+      "avg_home_attendance": 11556.333333333334,
+      "home_revenue": 3120210.0
+    },
+    {
+      "team_name": "Wolfsburg",
+      "home_matches": 3,
+      "total_home_attendance": 34389.0,
+      "avg_home_attendance": 11463.0,
+      "home_revenue": 3095010.0
+    },
+    {
+      "team_name": "Sheriff Tiraspol",
+      "home_matches": 3,
+      "total_home_attendance": 17067.0,
+      "avg_home_attendance": 5689.0,
+      "home_revenue": 1536030.0
+    }
+  ]
+}
